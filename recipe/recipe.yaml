@@ -1,8 +1,7 @@
 schema_version: 1
 
 context:
-  python_min: '3.11'
-  version: 2026.7.0
+  version: "2026.11.0"
 
 package:
   name: jax-galsim
@@ -10,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jax-galsim/jax_galsim-${{ version }}.tar.gz
-  sha256: 38491b94a6482314ee94cdd88d73a03461193656c346b1cbc1ca496f18990a0b
+  sha256: b6dc80c15e8e0353bf6c67b3c0f38b311229ff275606f0170355c9ef576f40e0
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
